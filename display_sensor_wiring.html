@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fan display and sensor wiring</title>
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#fff;color:#1c2430;font:17px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:900px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:20px;margin:34px 0 10px}
+p{margin:8px 0;max-width:68ch}
+figure{margin:22px 0 0} .scroll{overflow-x:auto}
+svg{display:block;width:100%;min-width:680px;height:auto;font-family:inherit}
+figcaption{color:#55606e;font-size:15px;margin-top:8px}
+.warn{border:1.5px solid #d12f2f;border-radius:8px;padding:10px 14px;margin:18px 0 0}
+table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #dde2e7;vertical-align:top}
+th{font-size:15px;color:#55606e;font-weight:600}
+.w{display:inline-block;min-width:34px;text-align:center;background:var(--c);color:#fff;font-weight:700;border-radius:4px;padding:1px 8px}
+ol{padding-left:24px;margin:8px 0} li{margin:7px 0;max-width:68ch}
+code{font:15px/1.4 Consolas,monospace;background:#f0f3f5;padding:1px 5px;border-radius:4px}
+@media print{main{padding:0} svg{min-width:0} h2{break-after:avoid} tr,li,figure{break-inside:avoid}}
+</style></head><body><main>
+<h1>Display and sensor wiring</h1>
+<p>Both modules share the same four pins on J4, the spare header on the right side of the fan PCB.</p>
+<p class="warn"><strong>Unplug both 12 V and USB before touching any wires.</strong> Use 3V3 only. Don't connect anything here to 5 V or 12 V.</p>
+<figure><div class="scroll"><svg viewBox="0 0 830 500" role="img" aria-label="J4 pin 3V3 goes to both display plus pins and sensor VIN. GND goes to display minus and sensor GND. Pin 8 goes to display D and sensor SDA. Pin 9 goes to display C and sensor SCL."><rect x="60" y="70" width="152" height="412" rx="10" fill="#e3f0e6" stroke="#2f7a4a" stroke-width="1.5"/>
+<text x="136" y="36" font-size="15" text-anchor="middle" font-weight="700" fill="#1c2430">Fan PCB, header J4</text>
+<text x="136" y="56" font-size="12" text-anchor="middle" font-weight="400" fill="#55606e">USB END at the top</text>
+<rect x="600" y="38" width="210" height="178" rx="10" fill="#fbe9e7" stroke="#b5483c" stroke-width="1.5"/>
+<rect x="600" y="274" width="210" height="216" rx="10" fill="#efe8f6" stroke="#6b4a94" stroke-width="1.5"/>
+<text x="728" y="24" font-size="15" text-anchor="middle" font-weight="700" fill="#1c2430">Display (HT16K33)</text>
+<text x="728" y="260" font-size="15" text-anchor="middle" font-weight="700" fill="#1c2430">Sensor (SHT31)</text>
+<line x1="330" y1="62" x2="330" y2="298" stroke="#d12f2f" stroke-width="4" stroke-linecap="round"/>
+<line x1="372" y1="126" x2="372" y2="331" stroke="#222222" stroke-width="4" stroke-linecap="round"/>
+<line x1="414" y1="158" x2="414" y2="397" stroke="#1f66c1" stroke-width="4" stroke-linecap="round"/>
+<line x1="456" y1="190" x2="456" y2="364" stroke="#b57f00" stroke-width="4" stroke-linecap="round"/>
+<line x1="216" y1="110" x2="330" y2="110" stroke="#fff" stroke-width="10"/>
+<line x1="216" y1="110" x2="330" y2="110" stroke="#d12f2f" stroke-width="4"/>
+<line x1="216" y1="144" x2="372" y2="144" stroke="#fff" stroke-width="10"/>
+<line x1="216" y1="144" x2="372" y2="144" stroke="#222222" stroke-width="4"/>
+<line x1="216" y1="314" x2="414" y2="314" stroke="#fff" stroke-width="10"/>
+<line x1="216" y1="314" x2="414" y2="314" stroke="#1f66c1" stroke-width="4"/>
+<line x1="216" y1="348" x2="456" y2="348" stroke="#fff" stroke-width="10"/>
+<line x1="216" y1="348" x2="456" y2="348" stroke="#b57f00" stroke-width="4"/>
+<line x1="330" y1="62" x2="596" y2="62" stroke="#fff" stroke-width="10"/>
+<line x1="330" y1="62" x2="596" y2="62" stroke="#d12f2f" stroke-width="4"/>
+<line x1="330" y1="94" x2="596" y2="94" stroke="#fff" stroke-width="10"/>
+<line x1="330" y1="94" x2="596" y2="94" stroke="#d12f2f" stroke-width="4"/>
+<line x1="372" y1="126" x2="596" y2="126" stroke="#fff" stroke-width="10"/>
+<line x1="372" y1="126" x2="596" y2="126" stroke="#222222" stroke-width="4"/>
+<line x1="414" y1="158" x2="596" y2="158" stroke="#fff" stroke-width="10"/>
+<line x1="414" y1="158" x2="596" y2="158" stroke="#1f66c1" stroke-width="4"/>
+<line x1="456" y1="190" x2="596" y2="190" stroke="#fff" stroke-width="10"/>
+<line x1="456" y1="190" x2="596" y2="190" stroke="#b57f00" stroke-width="4"/>
+<line x1="330" y1="298" x2="596" y2="298" stroke="#fff" stroke-width="10"/>
+<line x1="330" y1="298" x2="596" y2="298" stroke="#d12f2f" stroke-width="4"/>
+<line x1="372" y1="331" x2="596" y2="331" stroke="#fff" stroke-width="10"/>
+<line x1="372" y1="331" x2="596" y2="331" stroke="#222222" stroke-width="4"/>
+<line x1="456" y1="364" x2="596" y2="364" stroke="#fff" stroke-width="10"/>
+<line x1="456" y1="364" x2="596" y2="364" stroke="#b57f00" stroke-width="4"/>
+<line x1="414" y1="397" x2="596" y2="397" stroke="#fff" stroke-width="10"/>
+<line x1="414" y1="397" x2="596" y2="397" stroke="#1f66c1" stroke-width="4"/>
+<circle cx="330" cy="110" r="6.5" fill="#d12f2f"/>
+<circle cx="330" cy="62" r="6.5" fill="#d12f2f"/>
+<circle cx="330" cy="94" r="6.5" fill="#d12f2f"/>
+<circle cx="330" cy="298" r="6.5" fill="#d12f2f"/>
+<circle cx="372" cy="144" r="6.5" fill="#222222"/>
+<circle cx="372" cy="126" r="6.5" fill="#222222"/>
+<circle cx="372" cy="331" r="6.5" fill="#222222"/>
+<circle cx="414" cy="314" r="6.5" fill="#1f66c1"/>
+<circle cx="414" cy="158" r="6.5" fill="#1f66c1"/>
+<circle cx="414" cy="397" r="6.5" fill="#1f66c1"/>
+<circle cx="456" cy="348" r="6.5" fill="#b57f00"/>
+<circle cx="456" cy="190" r="6.5" fill="#b57f00"/>
+<circle cx="456" cy="364" r="6.5" fill="#b57f00"/>
+<rect x="190" y="102" width="26" height="16" rx="3" fill="#d12f2f" stroke="#d12f2f"/>
+<text x="180" y="115" font-size="15" text-anchor="end" font-weight="700" fill="#1c2430">3V3</text>
+<rect x="190" y="136" width="26" height="16" rx="3" fill="#222222" stroke="#222222"/>
+<text x="180" y="149" font-size="15" text-anchor="end" font-weight="700" fill="#1c2430">GND</text>
+<rect x="190" y="170" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="183" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">0</text>
+<rect x="190" y="204" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="217" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">1</text>
+<rect x="190" y="238" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="251" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">2</text>
+<rect x="190" y="272" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="285" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">3</text>
+<rect x="190" y="306" width="26" height="16" rx="3" fill="#1f66c1" stroke="#1f66c1"/>
+<text x="180" y="319" font-size="15" text-anchor="end" font-weight="700" fill="#1c2430">8</text>
+<text x="78" y="319" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">data</text>
+<rect x="190" y="340" width="26" height="16" rx="3" fill="#b57f00" stroke="#b57f00"/>
+<text x="180" y="353" font-size="15" text-anchor="end" font-weight="700" fill="#1c2430">9</text>
+<text x="78" y="353" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">clock</text>
+<rect x="190" y="374" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="387" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">10</text>
+<rect x="190" y="408" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="421" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">20</text>
+<rect x="190" y="442" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="180" y="455" font-size="13" text-anchor="end" font-weight="400" fill="#7a8491">21</text>
+<rect x="596" y="54" width="26" height="16" rx="3" fill="#d12f2f" stroke="#d12f2f"/>
+<text x="632" y="67" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">+</text>
+<text x="676" y="67" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">power</text>
+<rect x="596" y="86" width="26" height="16" rx="3" fill="#d12f2f" stroke="#d12f2f"/>
+<text x="632" y="99" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">+</text>
+<text x="676" y="99" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">also to 3V3</text>
+<rect x="596" y="118" width="26" height="16" rx="3" fill="#222222" stroke="#222222"/>
+<text x="632" y="131" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">-</text>
+<text x="676" y="131" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">ground</text>
+<rect x="596" y="150" width="26" height="16" rx="3" fill="#1f66c1" stroke="#1f66c1"/>
+<text x="632" y="163" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">D</text>
+<text x="676" y="163" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">data</text>
+<rect x="596" y="182" width="26" height="16" rx="3" fill="#b57f00" stroke="#b57f00"/>
+<text x="632" y="195" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">C</text>
+<text x="676" y="195" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">clock</text>
+<rect x="596" y="290" width="26" height="16" rx="3" fill="#d12f2f" stroke="#d12f2f"/>
+<text x="632" y="303" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">VIN</text>
+<text x="676" y="303" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">power</text>
+<rect x="596" y="323" width="26" height="16" rx="3" fill="#222222" stroke="#222222"/>
+<text x="632" y="336" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">GND</text>
+<text x="676" y="336" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">ground</text>
+<rect x="596" y="356" width="26" height="16" rx="3" fill="#b57f00" stroke="#b57f00"/>
+<text x="632" y="369" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">SCL</text>
+<text x="676" y="369" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">clock (SCL/T)</text>
+<rect x="596" y="389" width="26" height="16" rx="3" fill="#1f66c1" stroke="#1f66c1"/>
+<text x="632" y="402" font-size="15" text-anchor="start" font-weight="700" fill="#1c2430">SDA</text>
+<text x="676" y="402" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">data (SDA/RH)</text>
+<rect x="596" y="422" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="632" y="435" font-size="13" text-anchor="start" font-weight="700" fill="#7a8491">AL</text>
+<text x="676" y="435" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">leave empty</text>
+<rect x="596" y="455" width="26" height="16" rx="3" fill="#fff" stroke="#9aa3ad"/>
+<text x="632" y="468" font-size="13" text-anchor="start" font-weight="700" fill="#7a8491">AD</text>
+<text x="676" y="468" font-size="12" text-anchor="start" font-weight="400" fill="#55606e">leave empty</text></svg></div>
+<figcaption>A dot means the wires join. Lines that cross without a dot don't touch. Match the labels printed on your boards, because the pin order may differ from this drawing.</figcaption></figure>
+<h2>Connections</h2>
+<table><thead><tr><th>J4 on the PCB</th><th>Sensor pin</th><th>Display pin</th></tr></thead><tbody><tr><td><span class="w" style="--c:#d12f2f">3V3</span></td><td>VIN</td><td>both + pins</td></tr><tr><td><span class="w" style="--c:#222222">GND</span></td><td>GND</td><td>-</td></tr><tr><td><span class="w" style="--c:#1f66c1">8</span></td><td>SDA/RH</td><td>D</td></tr><tr><td><span class="w" style="--c:#b57f00">9</span></td><td>SCL/T</td><td>C</td></tr></tbody></table>
+<p>J4 has only one pin for each, so join the wires on a breadboard or your small wiring board: one row each for 3V3, GND, 8 and 9.</p>
+<h2>Step 1: sensor only</h2>
+<ol>
+<li>Solder the header pins or wires to both modules. Pins that are only pushed through the holes won't connect reliably.</li>
+<li>With the power off, wire the four sensor connections. Leave AL and AD empty.</li>
+<li>With a multimeter, check that 3V3 and GND don't beep together.</li>
+<li>Plug in <strong>USB only</strong>. The fan won't spin without 12 V, which is fine for this test.</li>
+<li>In the Arduino IDE, open <code>fan_display.ino</code>. Choose board <strong>ESP32C3 Dev Module</strong>, set <strong>USB CDC On Boot</strong> to Enabled, and upload.</li>
+<li>Open the Serial Monitor at <strong>115200</strong>. You should see a line like <code>SHT31 0x44  22.5 C  72.5 F  45.0 %RH</code>. It will also say <code>display not found</code> for now.</li>
+</ol>
+<h2>Step 2: add the display</h2>
+<ol>
+<li>Unplug USB, then wire the five display connections. Both + pins go to 3V3.</li>
+<li>Check again that 3V3 and GND don't beep together, then plug in USB.</li>
+<li>The display should switch between temperature and humidity, like <code>72 F</code> and <code>45 H</code>. The Serial Monitor should say <code>display ok</code>.</li>
+<li>Note whether the display's pins are above or below the digits when the text reads the right way up. The printed body depends on this.</li>
+<li>Unplug USB, connect the fan and 12 V, and check that both buttons still work.</li>
+</ol>
+<h2>If something doesn't work</h2>
+<table><thead><tr><th>What you see</th><th>What to try</th></tr></thead><tbody>
+<tr><td>Sensor not found</td><td>Check that SDA goes to 8 and SCL goes to 9. They're easy to swap. Then check the solder joints.</td></tr>
+<tr><td>Display not found</td><td>Check that D goes to 8 and C goes to 9, and that both + pins have 3V3.</td></tr>
+<tr><td>Neither is found</td><td>Check 3V3 and GND first: the meter should read about 3.3 V between them.</td></tr>
+<tr><td>Display is dim</td><td>Some dimness is normal on 3.3 V. Raise <code>BRIGHTNESS</code> in the sketch (0 to 15). Don't move a + wire to 5 V.</td></tr>
+<tr><td>ESP32 won't start or upload</td><td>Unplug the modules from J4 and try again. Pins 8 and 9 are also used at startup.</td></tr>
+<tr><td>Anything gets hot</td><td>Unplug it right away and check for swapped power and ground.</td></tr>
+</tbody></table>
+</main></body></html>

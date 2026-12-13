@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+
+# Arduino build output
+build/
+
+# KiCad local state, backups and generated reports
+.history/
+.mcp-backups/
+*.kicad_prl
+*.lck
+*.bak
+*_drc_violations.json
+
+# Regenerated meshes
+cad/out/wacky/_mesh/
+cad/out/wacky/mockup/_*.stl
+
+# Third-party screenshots, reference only: the repo is public
+cad/out/wacky/fan_designs_022.png
+cad/out/wacky/noctua_*.png
+
+# Private working notes
+*.local.md
