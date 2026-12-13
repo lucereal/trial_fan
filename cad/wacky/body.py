@@ -29,6 +29,7 @@ import display_mount as DM
 P = json.loads((OUT / "pod_interface.json").read_text())
 AZ, PIV_Y = P["piv_z"], P["piv_y"]
 MOCK = OUT / "mockup"
+MOCK.mkdir(exist_ok=True)
 LOW = (Align.CENTER, Align.CENTER, Align.MIN)
 
 # ---------------------------------------------------------------- PARAMETERS

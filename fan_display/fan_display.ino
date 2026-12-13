@@ -1,5 +1,5 @@
 // ESP32-C3 Super Mini fan + SHT31 sensor + HT16K33 4-digit display
-// (Arduino-ESP32 core 3.x). Based on fan_test.ino; the fan and buttons work the same.
+// (Arduino-ESP32 core 3.x). Fan control, buttons, sensor and display in one sketch.
 // I2C: SDA GPIO8, SCL GPIO9. Display 0x70, SHT31 0x44 (or 0x45). No libraries needed.
 // The fan still works if the sensor or display is missing or unplugged.
 // PWM: GPIO4 at 25 kHz, 8-bit. Tach: GPIO5, falling edge, 2 pulses/rev.

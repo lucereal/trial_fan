@@ -25,7 +25,8 @@ Then run these in order, each with `.venv/Scripts/python.exe wacky/<file>`:
 4. `body.py`: body, back panel and neck
 5. `desk_dock.py`: the desk foot
 
-Output goes to `out/wacky/`. `out/creative/` holds input geometry and is only
+Output goes to `out/wacky/`. Only the print files and one full assembly
+(`ASSEMBLY_desk.step`) are in git; the scripts recreate the rest. `out/creative/` holds input geometry and is only
 read. Each script checks its own clearances, overhangs and bed fit, and stops
 with an error if one fails.
 
@@ -75,8 +76,7 @@ The body fits the fan PCB in `trial_vega/` in the top folder (64 x 56 mm), an HT
   against your own jack and plug.
 - Masses and friction in the balance checks are estimates.
 
-## Older files
+## Note on the shoe
 
-`dock.py`, `dock_coupon.py`, `build_wacky.py` and the shoe part belong to an
-earlier quick-release dock version, and `body_mockup.py` is a rough model that
-`body.py` replaced. Keep `shoe.py` and `joints.py`: the knob is built from them.
+`shoe.py` also exports a `shoe` part from an earlier quick-release version.
+Only its knob is used now; `joints.py` is there because `shoe.py` needs it.

@@ -21,6 +21,7 @@ from common import *   # noqa: F403
 from display_mount import *   # noqa: F403  the mount itself
 
 OUT = Path(__file__).resolve().parent.parent / "out" / "console"
+OUT.mkdir(parents=True, exist_ok=True)
 RHO = 1.24 / 1000.0
 # ---------------------------------------------------------------- PARAMETERS
 PLATE_R, PLATE_C = 6.0, 0.6  # rounded outline and softened front edge

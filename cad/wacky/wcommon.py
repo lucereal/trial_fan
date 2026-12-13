@@ -188,7 +188,7 @@ def finish(fails, ok_note=""):
     if ok_note:
         print(ok_note)
 
-# ---- the camera-mount body's base. body_mockup.py and
+# ---- the camera-mount body's base. body.py and
 # desk_dock.py must agree on it: the dock's seat is this outline.
 BODY_W, BODY_H, BODY_D = 76.0, 90.0, 56.0
 BODY_R = 8.0                 # vertical corners

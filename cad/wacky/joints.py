@@ -9,7 +9,7 @@ sits in the plug's ring groove. The plug's tip chamfer cams it open on the way
 in; pulling out is stopped by a flat face, so it only lets go when you pull the
 tab at the top of the beam outward.
 
-Imported by shoe.py, dock.py and dock_coupon.py. Builds nothing on import.
+Imported by shoe.py. Builds nothing on import.
 """
 import math
 

@@ -46,7 +46,7 @@ The speed button has 4 pins: two pairs that are always connected to each other. 
 
 ## Controls
 
-The sketch is `fan_test/fan_test.ino`. It boots with the fan off, in mode 1.
+The sketch is `fan_display/fan_display.ino`. It boots with the fan off, in mode 1.
 
 | Control | Action |
 |---|---|
@@ -85,6 +85,6 @@ The sketch writes to the USB port itself, so logs show up after you upload this 
 3. Serial Monitor baud: **115200**
 4. After upload, open the monitor again. If the port disappeared, pick the new COM port.
 
-You should see `fan_test ready` at boot, a line on every button press, and a status line once a second. Press reset with the monitor already open if you miss the boot line.
+You should see `fan_display ready` at boot, a line on every button press, and a status line once a second. Press reset with the monitor already open if you miss the boot line.
 
 On core 2.x, use `ledcSetup()` and `ledcAttachPin()` instead of `ledcAttach()`.
